@@ -2,6 +2,7 @@
 'use client'
 
 import { useState, useEffect } from 'react'
+import Link from 'next/link'
 import { useRouter } from 'next/navigation'
 import { useAuth } from '../../context/AuthContext'
 
@@ -119,6 +120,10 @@ export default function LoginPage() {
             A API pode levar alguns segundos para responder.
           </p>
         )}
+
+        <p className="muted">
+          Ainda não tem conta? <Link href="/cadastro">Criar conta</Link>
+        </p>
       </form>
     </main>
   )
